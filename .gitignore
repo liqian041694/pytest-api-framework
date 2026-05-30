@@ -1,0 +1,11 @@
+# 虚拟环境
+.venv/
+venv/
+
+# 报告和缓存
+allure-results/
+.pytest_cache/
+
+# 编辑器配置
+.idea/
+.vscode/
